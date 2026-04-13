@@ -1,0 +1,20 @@
+import random
+number=random.randint(1,100)
+print("random number:")
+print(number)
+secret=random.randint(1,10)
+for attempt in range (3):
+    guess=int(input("guess number(1,10):"))
+    if guess==secret:
+     print("good one")
+     break
+    elif guess <= secret:
+       print("too low")
+    else:
+       print('to high')
+
+
+       
+    
+
+    
